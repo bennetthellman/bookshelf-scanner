@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+
+# Environment / secrets
+.env
+
+# Model weights (download separately — too large for git)
+*.pt
+
+# Personal data — photos, videos, reading lists
+*.HEIC
+*.heic
+*.MOV
+*.mov
+*.converted.jpg
+data/reading_list.json
+data/reading_list_categories.json
+
+# Generated outputs (regenerate with the pipeline)
+data/output/
+data/cache/
+data/frames/
+data/spine_debug/
+data/debug/
+
+# IDE / tool config
+.claude/
+.vscode/
+*.swp
+*.swo
+.DS_Store
